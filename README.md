@@ -23,6 +23,7 @@ CLIs are becoming the new API layer for AI agents. This list tracks tools that a
 ## Messaging & Communication
 
 - [Kapso CLI](https://x.com/andresmatte/status/2036061707529834773) - Provision WhatsApp numbers for AI agents via the official Meta WhatsApp Cloud API.
+- [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) - Expose one existing local agent or automation as a keyed trusted-LAN CLI capability with structured JSON output, target verification, and scriptable exit codes.
 - [Sendblue CLI](https://x.com/nikita_builds/status/2037220813888176563) - Give AI agents iMessage phone numbers with a two-step setup.
 
 ## Email
